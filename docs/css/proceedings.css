@@ -102,3 +102,36 @@ a:hover {
     display: flex;
     align-items: center;
 }
+
+.bibtex {
+    position: relative;
+    margin: 1.5em 0;
+}
+
+.bibtex pre {
+    background: #f6f8fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 1em;
+    overflow-x: auto;
+    font-size: 0.85em;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.bibtex-copy {
+    position: absolute;
+    top: 0.5em;
+    right: 0.5em;
+    font: inherit;
+    font-size: 0.8em;
+    padding: 0.2em 0.7em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.bibtex-copy:hover {
+    background: #eee;
+}
