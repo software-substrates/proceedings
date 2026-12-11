@@ -135,3 +135,17 @@ a:hover {
 .bibtex-copy:hover {
     background: #eee;
 }
+
+.paper-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.bibtex-copy.bibtex-paper-copy {
+    position: static;
+    flex-shrink: 0;
+    margin-left: 1em;
+    font-weight: normal;
+    font-size: small;
+}
